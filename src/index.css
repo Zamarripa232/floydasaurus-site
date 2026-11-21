@@ -1,0 +1,65 @@
+:root {
+    --bg: #111315;
+    --text: #e6e8eb;
+    --muted: #9aa0a6;
+    --accent: #6ea8fe;
+    --border: #2a2e33;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 680px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+}
+
+h1 {
+    margin-bottom: 0.25rem;
+}
+
+.role {
+    color: var(--muted);
+    margin-top: 0;
+}
+
+.links {
+    display: flex;
+    gap: 1rem;
+    margin: 1.5rem 0 3rem;
+}
+
+    .links a {
+        color: var(--accent);
+        text-decoration: none;
+        border: 1px solid var(--border);
+        padding: 0.4rem 0.9rem;
+        border-radius: 6px;
+    }
+
+        .links a:hover {
+            border-color: var(--accent);
+        }
+
+.job {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.org {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
