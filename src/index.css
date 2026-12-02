@@ -2,8 +2,32 @@
     --bg: #111315;
     --text: #e6e8eb;
     --muted: #9aa0a6;
-    --accent: #6ea8fe;
-    --border: #2a2e33;
+    --accent: #99ff99;
+    --border: #47b347;
+}
+
+.top-nav {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.top-nav a,
+.top-nav button {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.top-nav .active {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 body {

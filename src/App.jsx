@@ -1,35 +1,24 @@
-import { resume } from "./resume";
+import { BrowserRouter, Routes, Route, NavLink } from "react-router";
+import Resume from "./pages/Resume";
+import Projects from "./pages/Projects"
+import About from "./pages/About"
 
 export default function App() {
   return (
-    <main className="container">
-      <header>
-        <h1>{resume.name}</h1>
-        <p className="role">{resume.role}</p>
-        <p>{resume.bio}</p>
-
-        <nav className="links">
-          {resume.links.map((link) => (
-            <a key={link.label} href={link.url} target="_blank" rel="noreferrer">
-              {link.label}
-            </a>
-          ))}
+    <BrowserRouter>
+      <main className="container">
+        <nav className="top-nav">
+          <NavLink to="/" end>Resume</NavLink>
+          <NavLink to="/projects">Projects</NavLink>
+          <NavLink to="/about">About</NavLink>
         </nav>
-      </header>
 
-      <section>
-        <h2>Experience</h2>
-        {resume.experience.map((job) => (
-          <article key={job.title} className="job">
-            <div className="job-header">
-              <strong>{job.title}</strong>
-              <span>{job.period}</span>
-            </div>
-            <div className="org">{job.org}</div>
-            <p>{job.summary}</p>
-          </article>
-        ))}
-      </section>
-    </main>
+        <Routes>
+          <Route path="/" element={<Resume />}/>
+          <Route path="/projects" element={<Projects />}/>
+          <Route path="/about" element={<About />}/>
+        </Routes>
+      </main>
+    </BrowserRouter>
   );
 }
